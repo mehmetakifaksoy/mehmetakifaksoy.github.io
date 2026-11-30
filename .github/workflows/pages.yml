@@ -24,7 +24,7 @@ jobs:
           python3 scripts/build.py
           mkdir _site
           cp index.html archive.html robots.txt sitemap.xml _site/
-          cp -r assets yazilar projeler hakkimda prompt-injection 2021 _site/
+          cp -r assets yazilar projeler hakkimda prompt-injection 2021 fablehops-beta-m4 _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
